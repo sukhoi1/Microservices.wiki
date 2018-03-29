@@ -6,7 +6,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 ### Nouns:
 * network, load balancer: web garden, database server, servers;
 
-### Plobram field:
+### Ploblem field:
 * session, 
 * configuration, 
 * distributed transaction
