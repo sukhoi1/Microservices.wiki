@@ -4,4 +4,4 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * https://www.pinterest.com/sukhoi1/
 
 ### Nouns:
-* network, load balancer: web garden, database server, servers;
+* network, load balancer: web garden, database server, servers, session, configuration;
