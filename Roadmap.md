@@ -36,3 +36,4 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 
 
 * https://stackshare.io/microservices-tools
+* RabbitMQ: http://microsoftintegration.guru/2015/05/11/rabbitmq-training-for-net-c/?gclid=EAIaIQobChMIot_imreS2gIVTLXtCh07CQQqEAAYASAAEgJXU_D_BwE
