@@ -31,3 +31,4 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * http://dnsclient.michaco.net/
 
 * Kafka vs. RabbitMQ - https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka
+* Message Brokers: Kafka vs. RabbitMQ https://dzone.com/articles/exploring-message-brokers
