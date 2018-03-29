@@ -6,6 +6,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 ### Nouns:
 * network, load balancer: web garden, database server, servers;
 
+
 ### Ploblem field:
 * session, 
 * configuration, 
@@ -13,7 +14,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 
 ### Q?
 * API Gateway  - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
-
+* Service Discovery
 
 ### Tools
 * ZooKeeper
