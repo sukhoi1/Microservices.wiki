@@ -12,4 +12,12 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * distributed transaction
 
 ### Q?
-* API Gateway
+* API Gateway  - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
+
+
+### Tools
+* ZooKeeper
+* Kafka
+* Nginx - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
+* Consul
+* Docker
