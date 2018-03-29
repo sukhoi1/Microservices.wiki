@@ -14,7 +14,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 
 ### Q?
 * API Gateway  - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
-* Service Discovery
+* Service Discovery and Health Checks - http://michaco.net/blog/ServiceDiscoveryAndHealthChecksInAspNetCoreWithConsul
 
 ### Tools
 * ZooKeeper
