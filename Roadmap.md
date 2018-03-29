@@ -29,3 +29,5 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * Consul
 * Docker
 * http://dnsclient.michaco.net/
+
+* Kafka vs. RabbitMQ - https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka
