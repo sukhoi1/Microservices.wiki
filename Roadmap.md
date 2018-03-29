@@ -10,3 +10,6 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * session, 
 * configuration, 
 * distributed transaction
+
+Q?
+* API Gateway
