@@ -12,6 +12,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * configuration, 
 * distributed transaction,
 * logging
+* automated deployment
 
 ### Q?
 * API Gateway  - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
