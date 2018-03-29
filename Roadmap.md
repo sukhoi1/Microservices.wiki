@@ -13,7 +13,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 * distributed transaction,
 * logging
 * automated deployment
-* message broker: sync, async
+* message broker: sync, async (tcp, http)
 
 ### Q?
 * API Gateway  - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
