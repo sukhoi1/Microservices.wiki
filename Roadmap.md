@@ -2,6 +2,7 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 
 * https://coggle.it/
 * https://www.pinterest.com/sukhoi1/
+* https://stackshare.io
 
 ### Nouns:
 * network, load balancer: web garden, database server, servers;
@@ -32,3 +33,6 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 
 * Kafka vs. RabbitMQ - https://content.pivotal.io/blog/understanding-when-to-use-rabbitmq-or-apache-kafka
 * Message Brokers: Kafka vs. RabbitMQ https://dzone.com/articles/exploring-message-brokers
+
+
+* https://stackshare.io/microservices-tools
