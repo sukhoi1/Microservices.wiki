@@ -1,1 +1,0 @@
-https://app.pluralsight.com/player?course=microservices-architecture&author=rag-dhiman&name=microservices-architecture-m1&clip=3&mode=live
