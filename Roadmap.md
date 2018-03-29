@@ -10,7 +10,8 @@ https://app.pluralsight.com/player?course=microservices-architecture&author=rag-
 ### Ploblem field:
 * session, 
 * configuration, 
-* distributed transaction
+* distributed transaction,
+* logging
 
 ### Q?
 * API Gateway  - https://www.nginx.com/blog/building-microservices-using-an-api-gateway/
