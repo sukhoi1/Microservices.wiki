@@ -16,3 +16,11 @@ https://msdn.microsoft.com/en-us/library/jj591559.aspx
 
 ### DDD
 Domain-driven design (DDD) is  an approach to software development for complex needs by connecting the implementation to an evolving model: project's primary focus on the core domain and iteratively refine model;
+
+### Event-driven architecture
+* An event-driven architecture consists of event creators and event consumers.
+* Event-driven architecture: publisher subscriber pattern
+* message-driven architecture vs. event-driven architecture 
+       * message has a clear addressable recipient
+       * while an event just happen for others (0-N) to observe it
+       * source: https://stackoverflow.com/questions/1659351/message-driven-vs-event-driven-approaches-to-application-integration
