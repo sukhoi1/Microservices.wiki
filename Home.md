@@ -24,3 +24,4 @@ Domain-driven design (DDD) is  an approach to software development for complex n
        * message has a clear addressable recipient
        * while an event just happen for others (0-N) to observe it
        * source: https://stackoverflow.com/questions/1659351/message-driven-vs-event-driven-approaches-to-application-integration
+       * Events driven architectures can be implemented with or without messaging. Messaging is one way to communicate events raised by producers to consumers in a reliable, guaranteed manner. 
